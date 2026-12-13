@@ -8,7 +8,6 @@ Full-stack developer from Dhaka, Bangladesh. I build web applications with React
 
 - B.Sc. in Software Engineering, Daffodil International University (2026)
 - Build REST APIs and role-based dashboards with TypeScript, Express, Prisma and PostgreSQL
-- Run [Prime Gear BD](https://primegearbd.com), where I handle the store, tracking and ad setup myself
 - Interested in SaaS products and tools that save time for small businesses
 
 ## Tech stack
